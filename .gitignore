@@ -42,4 +42,6 @@ app.*.map.json
 # Exceptions to above rules.
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 node_modules
-config.bat
+
+# env files (secrets - never commit)
+.env*
